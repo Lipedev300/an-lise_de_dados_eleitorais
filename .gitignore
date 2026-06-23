@@ -1,0 +1,8 @@
+    # ambiente virtual do python
+    .venv/
+
+    # dataset real, CSV muito grande
+    perfil_eleitorado_2022.csv
+
+    # pdf que continha orientações sobre o dataset (isso irá estar no readme)
+    leiame.pdf
